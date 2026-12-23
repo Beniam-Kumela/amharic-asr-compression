@@ -1,0 +1,13 @@
+# Archived run versions, plus preparation/plotting dependencies.
+numpy==1.26.4
+scipy==1.14.1
+transformers==4.51.3
+datasets==3.6.0
+huggingface-hub==0.31.4
+tokenizers==0.21.4
+pyarrow==19.0.1
+soundfile==0.12.1
+jiwer==3.1.0
+safetensors==0.5.3
+pandas==2.2.3
+matplotlib==3.9.4

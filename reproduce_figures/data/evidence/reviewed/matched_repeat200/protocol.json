@@ -1,0 +1,81 @@
+{
+  "action": "repeat",
+  "dataset": "waxal",
+  "split": "validation",
+  "limit": 0,
+  "threads": 4,
+  "warmup": 5,
+  "attention": "fast",
+  "modes": [
+    "torch_cpu_606",
+    "torch_cpu",
+    "F32",
+    "F16",
+    "Q8_ALL_WEIGHT",
+    "Q4_ALL_WEIGHT"
+  ],
+  "repeats": 3,
+  "manifest_sha256": "812d16a6cf30e258192b3aa4828ddc9cc9b5eb6cd12b3e26528207b3540e59a4",
+  "audio_sha256": "838afcc304bc683959ecd5ea642cb4a5ddda39f0f20e0fee7631d7c5af53e71e",
+  "original_weights": {
+    "model.safetensors": "288e0429102ddae95d05151d0ec0aaa922e0913059a1d3c5e518e1f0d0279613"
+  },
+  "original_config": {
+    "added_tokens.json": "1dc23f87939ef9548be9725839aa601dac33b31b015bc8b7dae732d9c782eb0a",
+    "config.json": "847e117dc3079191d1ef7f13159366690f7c131d85a063b41fe9c905f85fa918",
+    "preprocessor_config.json": "8e6281aad64f97e40534135a59dcc5d33571efae376f2a25adf5551951897ab4",
+    "special_tokens_map.json": "12c86eceae1dfbb1cc4f06436f634fa05d25fdd0bdce735262437eb3d7925d91",
+    "tokenizer_config.json": "b579574a5faaef524df662b2bdeab27e926745b231d0300034fd5a601508f823",
+    "vocab.json": "4ff4217df4447adc637ab00ae82128cfe71e3cbad24109103defbf21bda4478a"
+  },
+  "compact_weights": {
+    "weights.pt": "09e8ef77f4deaf1a62f3f3e987a8fdc1feeb2b3bf1d78ef4e037e4afb651356e",
+    "architecture.json": "1f2f8069c5bc210c21079ffe8db757856bbe8cb48ae57e4b33d7e1a00966c5c4"
+  },
+  "compact_config": {
+    "added_tokens.json": "1dc23f87939ef9548be9725839aa601dac33b31b015bc8b7dae732d9c782eb0a",
+    "architecture.json": "1f2f8069c5bc210c21079ffe8db757856bbe8cb48ae57e4b33d7e1a00966c5c4",
+    "config.json": "3e587c5b5b4bd598255fdb8751082959f6353affe3c05d3760b0d54ce7736504",
+    "preprocessor_config.json": "8e6281aad64f97e40534135a59dcc5d33571efae376f2a25adf5551951897ab4",
+    "special_tokens_map.json": "12c86eceae1dfbb1cc4f06436f634fa05d25fdd0bdce735262437eb3d7925d91",
+    "tokenizer_config.json": "b579574a5faaef524df662b2bdeab27e926745b231d0300034fd5a601508f823",
+    "vocab.json": "4ff4217df4447adc637ab00ae82128cfe71e3cbad24109103defbf21bda4478a"
+  },
+  "mlx_models": {
+    "F32": {
+      "weights.safetensors": "6b8d063e702b75ec2e523be1c2d3e9eb44fd50266766bcc193e737b02e3e01a6",
+      "meta.json": "6c47053a54f505ca0c953bbb72a9be16b9de6c7ff4033514e357d527295e99bf"
+    },
+    "F16": {
+      "weights.safetensors": "7e0003da04b97c29872b4d9496103aa0849b0fd1e5e9ad6af74271da90b85551",
+      "meta.json": "0ddd72e62c2a414cb8a9f56bc862f495aeb0fe3796b1e159bbd753a7eea26988"
+    },
+    "Q8_ALL_WEIGHT": {
+      "weights.safetensors": "92d3b7665ee814af257bdbb3a6907b1cc608514921bb4c4a82447fbc6fbe0d9f",
+      "meta.json": "dc02e50a22dbb2e575dcf6f6ddb233ad56dc4fe9dfda34ea66b3bbb9807e09e2"
+    },
+    "Q4_ALL_WEIGHT": {
+      "weights.safetensors": "4cfb6f3e462321917625c565c6b7accf47d2d1c78181f721e53900cd5c19997c",
+      "meta.json": "f366b9e810f6384c4c83c0bfe5619ae1b5bc5c82781121037c370c47b109522c"
+    }
+  },
+  "code": {
+    "final_suite.py": "bb00087fe19e953bf1775115760684a5d8efd7d0d03bf88a0d761fda988d22a2",
+    "final_bench.py": "191450864d10d54daf4c4ee59f86ba30c7298d1f99231cfe157657a7103634d6",
+    "final_common.py": "570a9ce6cb00e32cc8a5fdcc36704f9c074459143c9561340deb590dcaa38547",
+    "model.py": "848494f72e263b8b72ec33d95017a93046f0d445626e69966bf7f4d74f0f3dd9",
+    "data.py": "b1e0dda6512cc4065330b083d758d80251c78394639698eb2ad43b154d71df51",
+    "mlx_model.py": "934da9022f4314a8ac491241590c3ccbb59b17d7de2c4e532a534527c8722cfe",
+    "convert.py": "a4f243145fead77c92eded89a344878eea55361360ca94867d35e6386875058e",
+    "quant_policy.py": "ddd1ab10d56d5f75335cd90d9937601bc01a039878a68060bb57235993bdb50d",
+    "audit_coverage.py": "4ab145f45ad3d60456994e7db8185f1533d6491b3e4dc25bbb726d014a697dd9"
+  },
+  "hardware": {
+    "machine": "arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "chip": "Apple M4",
+    "ram_bytes": "17179869184",
+    "cpu_count": "10"
+  },
+  "versions": "certifi==2026.11.20\ncffi==2.1.1\ncharset-normalizer==3.5.3\nclick==8.5.1\ncontourpy==1.3.3\ncycler==0.12.1\nfilelock==4.7.0\nfonttools==4.69.1\nfsspec==2026.9.0\nhf-xet==1.8.2\nhuggingface_hub==0.36.2\nidna==3.22\nJinja2==3.1.6\njiwer==3.1.0\nkiwisolver==1.5.1\nMarkupSafe==3.0.4\nmatplotlib==3.11.2\nmlx==0.32.5\nmlx-metal==0.32.5\nmpmath==1.3.0\nnetworkx==3.6.1\nnumpy==1.26.4\npackaging==26.4\npillow==13.0.0\nprotobuf==7.37.1\npsutil==7.2.2\npycparser==3.12\npyparsing==3.3.4\npython-dateutil==4.0.0\nPyYAML==6.0.5\nRapidFuzz==4.0.1\nregex==2026.12.19\nrequests==2.34.2\nsafetensors==0.8.0\nscipy==1.17.1\nsentencepiece==0.2.3\nsoundfile==0.14.0\nsympy==1.13.1\ntokenizers==0.21.4\ntorch==2.6.0\ntqdm==4.70.2\ntransformers==4.51.3\ntyping_extensions==4.16.0\ntzdata==2026.6\nurllib3==2.8.1"
+}

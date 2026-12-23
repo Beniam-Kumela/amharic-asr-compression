@@ -1,0 +1,45 @@
+# Local environments, configuration and secrets
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.token
+*.pem
+*.key
+config.local.sh
+registry.local.json
+# Private models, datasets, and new experiment outputs
+/reproduce_models/**/models/
+/reproduce_models/**/data/
+/reproduce_models/**/results/
+/reproduce_models/**/logs/
+/reproduce_models/**/work/
+/reproduce_models/**/huggingface/
+/reproduce_models/**/validation200/
+/reproduce_models/**/test_data/
+private*/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+*.wav
+*.flac
+*.zip
+*.log
+*.jsonl
+!/reproduce_figures/data/evidence/original_run/training.log
+!/reproduce_figures/data/evidence/original_run/validation.jsonl
+# Exclude manuscript sources and document outputs
+*.tex
+*.bib
+*.sty
+*.pdf
+*.docx
+*.aux
+*.bbl
+*.blg
+*.synctex.gz

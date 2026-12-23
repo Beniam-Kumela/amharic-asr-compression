@@ -1,0 +1,11 @@
+{
+  "state": "COMPLETED",
+  "elapsed_seconds": 65498,
+  "gpu_model": "NVIDIA H200",
+  "gpu_count": 4,
+  "allocated_cpus": 16,
+  "requested_memory_gib": 128,
+  "exit_code": 0,
+  "selected_step": 28000,
+  "compact_parameters": 303053467
+}

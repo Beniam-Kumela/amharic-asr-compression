@@ -1,0 +1,59 @@
+{
+  "run": "prune50",
+  "python": "3.10.14 | packaged by conda-forge | (main, Mar 20 2024, 12:45:18) [GCC 12.3.0]",
+  "packages": {
+    "torch": "2.4.1+cu121",
+    "transformers": "4.51.3",
+    "datasets": "3.6.0",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "soundfile": "0.12.1",
+    "jiwer": "3.1.0",
+    "safetensors": "0.5.3",
+    "huggingface-hub": "0.31.4",
+    "tokenizers": "0.21.4"
+  },
+  "teacher_snapshot": "edda1ab0af0d3cca4f4a6fd0b17ef3726bcce12a",
+  "teacher_path": "$W2VBERT_PATH",
+  "data_path": "$AMH_DATA",
+  "data_stats": {
+    "train": {
+      "rows": 38022,
+      "hours": 189.70835999999883,
+      "speakers": 566,
+      "eligible_rows": 38022,
+      "eligible_hours": 189.70835999999883,
+      "selected_count": 38022,
+      "manifest_sha256": "2246e7ce78c019cb0c6acf7d6bf8d517522cb71c303007973290dd38325b8282"
+    },
+    "validation": {
+      "rows": 2912,
+      "hours": 13.966099999999994,
+      "speakers": 28,
+      "eligible_rows": 2912,
+      "eligible_hours": 13.966099999999994,
+      "selected_count": 400,
+      "manifest_sha256": "aeeac95602358df48adf3eb6e06ab9d2ee4f1841c2d24b0fa0c3b9f99d0662f9"
+    },
+    "test": {
+      "rows": 3420,
+      "hours": 16.241000000000035,
+      "speakers": 24,
+      "eligible_rows": 3420,
+      "eligible_hours": 16.241000000000035,
+      "selected_count": 3420,
+      "manifest_sha256": "6bfc69ee77097dd19c508e938b498e57dabed088542ac1396b16a8711c2b9382"
+    }
+  },
+  "weights": {
+    "teacher_weights": {
+      "bytes": 2424499668,
+      "sha256": "288e0429102ddae95d05151d0ec0aaa922e0913059a1d3c5e518e1f0d0279613"
+    },
+    "compact_weights": {
+      "bytes": 1212531676,
+      "sha256": "09e8ef77f4deaf1a62f3f3e987a8fdc1feeb2b3bf1d78ef4e037e4afb651356e"
+    }
+  },
+  "privacy_note": "Local paths replaced with symbolic names; numerical values and hashes retained."
+}

@@ -1,0 +1,20 @@
+{
+  "models": {
+    "606M": {
+      "parameters": 606098651,
+      "hashes": {
+        "config.json": "847e117dc3079191d1ef7f13159366690f7c131d85a063b41fe9c905f85fa918",
+        "preprocessor_config.json": "8e6281aad64f97e40534135a59dcc5d33571efae376f2a25adf5551951897ab4"
+      }
+    },
+    "303M": {
+      "parameters": 303053467,
+      "hashes": {
+        "config.json": "3e587c5b5b4bd598255fdb8751082959f6353affe3c05d3760b0d54ce7736504",
+        "preprocessor_config.json": "8e6281aad64f97e40534135a59dcc5d33571efae376f2a25adf5551951897ab4",
+        "architecture.json": "1f2f8069c5bc210c21079ffe8db757856bbe8cb48ae57e4b33d7e1a00966c5c4"
+      }
+    }
+  },
+  "scope": "Archived exact parameter inventory and per-layer dimensions."
+}

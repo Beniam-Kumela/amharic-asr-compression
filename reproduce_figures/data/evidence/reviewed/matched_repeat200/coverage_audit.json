@@ -1,0 +1,33 @@
+{
+  "policy": "matched_all_eligible_v1",
+  "parameters": 303053467,
+  "eligible_tensors": 227,
+  "packed_matmul_elements": 289448448,
+  "storage_only_conv_elements": 13122560,
+  "quantized_elements": 302571008,
+  "quantized_fraction": 0.9984080069936966,
+  "floating_point_elements": 482459,
+  "precision_elements": {
+    "F32": {
+      "F32": 303053467
+    },
+    "F16": {
+      "F32": 272704,
+      "F16": 302780763
+    },
+    "Q8_ALL_WEIGHT": {
+      "F32": 272704,
+      "Q8_G32": 163840,
+      "F16": 209755,
+      "Q8_G64": 289284608,
+      "Q8_G64_STORAGE": 13122560
+    },
+    "Q4_ALL_WEIGHT": {
+      "F32": 272704,
+      "Q4_G32": 163840,
+      "F16": 209755,
+      "Q4_G64": 289284608,
+      "Q4_G64_STORAGE": 13122560
+    }
+  }
+}

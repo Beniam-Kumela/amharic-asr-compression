@@ -1,0 +1,99 @@
+[
+  {
+    "id": "w2vb606",
+    "source": "$W2VBERT_PATH",
+    "kind": "ctc",
+    "family": "W2v-BERT",
+    "expected": 606098651,
+    "exposure": "reported_no_finetuning",
+    "note": "Original monolingual checkpoint; audit pretraining separately"
+  },
+  {
+    "id": "w2vb303",
+    "source": "$COMPACT_PATH",
+    "kind": "compact",
+    "family": "W2v-BERT",
+    "exposure": "reported_no_finetuning",
+    "note": "Pre-recovery 50% export; historical run had 303053467 parameters. New training may select different units."
+  },
+  {
+    "id": "afri94",
+    "source": "badrex/Ethio-ASR-multilingual-94M",
+    "kind": "ctc",
+    "family": "HuBERT",
+    "expected": 94690848,
+    "exposure": "reported_no_finetuning"
+  },
+  {
+    "id": "mms300",
+    "source": "badrex/Ethio-ASR-multilingual-300M",
+    "kind": "ctc",
+    "family": "MMS",
+    "exposure": "reported_no_finetuning"
+  },
+  {
+    "id": "mms1b",
+    "source": "badrex/Ethio-ASR-multilingual-1B",
+    "kind": "ctc",
+    "family": "MMS",
+    "exposure": "reported_no_finetuning"
+  },
+  {
+    "id": "w2vb_multi",
+    "source": "badrex/Ethio-ASR-multilingual-600M",
+    "kind": "ctc",
+    "family": "W2v-BERT",
+    "exposure": "reported_no_finetuning"
+  },
+  {
+    "id": "xlsr53",
+    "source": "agkphysics/wav2vec2-large-xlsr-53-amharic",
+    "kind": "ctc",
+    "family": "XLSR",
+    "exposure": "unknown"
+  },
+  {
+    "id": "whisper_waxal_tiny",
+    "source": "waxal-benchmarking/whisper-tiny-waxal-amh",
+    "kind": "whisper",
+    "family": "Whisper",
+    "exposure": "unknown"
+  },
+  {
+    "id": "whisper_waxal_small",
+    "source": "waxal-benchmarking/whisper-small-waxal-amh",
+    "kind": "whisper",
+    "family": "Whisper",
+    "exposure": "unknown"
+  },
+  {
+    "id": "hohe",
+    "source": "snapwre/hohe-asr-amharic",
+    "kind": "ctc",
+    "family": "W2v-BERT",
+    "exposure": "unknown",
+    "note": "Greedy, no external LM"
+  },
+  {
+    "id": "saar_v3",
+    "source": "SaarAI/Amharic-ASR-v3",
+    "kind": "ctc",
+    "family": "W2v-BERT",
+    "exposure": "unknown",
+    "note": "Greedy, no external LM"
+  },
+  {
+    "id": "shook_tiny",
+    "source": "b1n1yam/shook-tiny",
+    "kind": "whisper",
+    "family": "Whisper",
+    "exposure": "unknown"
+  },
+  {
+    "id": "shook_medium",
+    "source": "b1n1yam/shook-medium-amharic-2k",
+    "kind": "whisper",
+    "family": "Whisper",
+    "exposure": "unknown"
+  }
+]
