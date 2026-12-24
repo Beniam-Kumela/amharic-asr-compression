@@ -226,10 +226,10 @@ Keep the original runs/data intact; use new output locations to reproduce. Do no
 
 ## 8. Publication and licensing
 
-This release is prepared for public sharing but does not select a software license on the authors' behalf. Before publishing, add an appropriate `LICENSE` after confirming rights to redistribute the code and provide the paper citation. The external model and dataset licenses remain their respective providers' terms; check them before redistribution or use. The repository includes code, dependency specifications, reference identity checks and curated historical evidence.
+Original research code is licensed under PolyForm Noncommercial 1.0.0. See [license scope and upstream notices](../../NOTICE.md) and the [publication links](../../README.md#publication-links). External checkpoints and datasets retain their respective licenses. The repository contains curated historical evidence; no new full training run is claimed.
 
 ## 9. Export the trained model and benchmark inputs
 
 After training or to preserve the existing paper checkpoint, follow [`matched_quantization/README.md`](../matched_quantization/README.md) and [repository README](../../README.md). Do not commit raw WAV files, local logs, model weights, manifests containing recording identifiers, or authentication material to the code repository. Review licenses and metadata first.
 
-For local inference, obtain the compact export and frozen input bundles as described above; the pinned original teacher can also be downloaded with `matched_quantization/download_teacher.py`. To export completed result summaries without raw predictions, use `python export_aggregates.py --source <completed-results-directory> --out <new-reviewed-output-directory>`. Review labels manually; the script rejects unrecognized nonnumeric text and removes identifying columns. [repository README](../../README.md) explains the complete archival workflow.
+For local inference, obtain the compact export and frozen input bundles as described above; the pinned original teacher can also be downloaded with `matched_quantization/download_teacher.py`. To export completed result summaries without raw predictions, use `python export_aggregates.py --source <completed-results-directory> --out <new-reviewed-output-directory>`. Review labels manually; the script rejects unrecognized nonnumeric text and removes identifying columns. Keep reviewed aggregate results separate from raw recordings and predictions.

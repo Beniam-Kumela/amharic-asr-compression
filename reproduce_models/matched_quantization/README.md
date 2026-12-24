@@ -20,7 +20,7 @@ bash bench.sh final repeat --dataset waxal --data "$VAL_DATA" --out results/matc
 "$PYTHON" plot_deployment.py results/matched_repeat200/summary.csv --out results/matched_repeat200/figures
 ```
 
-`coverage_audit.json` records exactly how many original parameter elements are packed, storage-only, and floating point. The audit compares source/architecture hashes, tensor names, original shapes, group sizes, storage-only flags and precision inventory for all four formats. Benchmark suite verifies model files against their recorded hashes, runs each mode in a fresh process and rotates ordering. Keep machine plugged in, avoid other workloads, use four CPU threads and fast attention. `--resume` only resumes the same benchmark protocol, not conversion. Summary files include all six modes, including original and compact CPU FP32. Per-tensor metadata increases file size slightly; report measured sizes under the new format rather than copying the old values. No new measured results are included.
+`coverage_audit.json` records exactly how many original parameter elements are packed, storage-only, and floating point. The audit compares source/architecture hashes, tensor names, original shapes, group sizes, storage-only flags and precision inventory for all four formats. Benchmark suite verifies model files against their recorded hashes, runs each mode in a fresh process and rotates ordering. Keep machine plugged in, avoid other workloads, use four CPU threads and fast attention. `--resume` only resumes the same benchmark protocol, not conversion. Summary files include all six modes, including original and compact CPU FP32. Per-tensor metadata increases file size slightly; report measured sizes under the new format rather than copying the old values. Historical measured results are preserved in `../../reproduce_figures/data/evidence/reviewed/matched_repeat200/`; these commands generate new measurements.
 
 Once validation results are satisfactory, optional held-out test runs (all modes):
 
@@ -33,7 +33,7 @@ If only the precision comparison is needed, append `--modes F32 F16 Q8_ALL_WEIGH
 
 ## Validation
 
-Python syntax, Bash syntax and dependency-free policy tests were checked in the authoring environment. Native MLX kernel tests, checkpoint conversion, parity, runtime benchmarks and real coverage audit require the user's Mac and data and have not been run here. Preserve the actual reported coverage, timing and accuracy before revising the manuscript.
+The archived deployment benchmark used a MacBook Pro with Apple M4 (10-core CPU, 10-core GPU, 16 GB unified memory). Refer to the preserved benchmark protocol, summaries and coverage audit for historical results. A fresh reproduction requires target-hardware parity, conversion and coverage checks; timing may vary.
 
 ## Computational profiling
 

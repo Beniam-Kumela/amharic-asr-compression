@@ -1,0 +1,11 @@
+Creative Commons Attribution 4.0 International
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 Beniam Kumela
+
+The author's original aggregate results and figures identified in NOTICE.md
+are licensed under CC BY 4.0. The official legal code governs:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: Beniam Kumela, Towards Efficient On-Device Amharic ASR (2026).
+Identify modifications and retain applicable attribution and notices.
+Third-party material is excluded from this grant.

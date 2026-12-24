@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the accompanying manuscript."
+title: "Towards Efficient On-Device Amharic ASR"
+authors:
+  - family-names: Kumela
+    given-names: Beniam
+type: software
+preferred-citation:
+  type: unpublished
+  title: "Towards Efficient On-Device Amharic ASR"
+  authors:
+    - family-names: Kumela
+      given-names: Beniam
+  year: 2026
+  notes: "Manuscript; arXiv identifier forthcoming."

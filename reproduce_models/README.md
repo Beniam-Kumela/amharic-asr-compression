@@ -18,6 +18,8 @@ bash submit_sweep.sh
 bash submit_sweep.sh --submit
 ```
 
-Set the dataset revisions and confirm source hashes before training. All runs use a 50,000-step horizon and 10,000-step budget ramp. Use the [matched quantization guide](matched_quantization/README.md) on Apple Silicon to reproduce FP32, FP16, INT8, INT4, CPU comparisons and profiling. Set ARTIFACT_ROOT to external local storage; no model weights or audio are tracked here. Model weights can be published to Hugging Face separately when ready.
+Set the dataset revisions and confirm source hashes before training. All runs use a 50,000-step horizon and 10,000-step budget ramp. Use the [matched quantization guide](matched_quantization/README.md) on Apple Silicon to reproduce FP32, FP16, INT8, INT4, CPU comparisons and profiling. Set ARTIFACT_ROOT to external local storage; no model weights or audio are tracked here. See the [publication links](../README.md#publication-links) for the planned Hugging Face release.
 
 Historical evidence lives in `../reproduce_figures/data/`. Recreate the numerical figures using `../reproduce_figures/reproduce.sh` without running inference. Never overwrite the original archival runs when reproducing.
+
+See [licensing and upstream notices](../NOTICE.md) before redistributing code or trained outputs.
