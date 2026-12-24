@@ -4,14 +4,14 @@ Copyright (c) 2026 Beniam Kumela, for original contributions only.
 
 | Material | Terms |
 | --- | --- |
-| Original research code in `reproduce_models/`, including training, pruning, evaluation and inference | [PolyForm Noncommercial 1.0.0](LICENSE) |
-| Original standalone figure tooling in `reproduce_figures/scripts/` and `reproduce_figures/reproduce.sh` | [MIT](LICENSES/MIT.txt) |
-| Original aggregate numerical results in `reproduce_figures/data/`, original generated/reference figures and `assets/amharic_asr_toc.png` | [CC BY 4.0](LICENSES/CC-BY-4.0.txt), only to the extent of rights held by the author |
-| Other original documentation | PolyForm for software documentation; CC BY 4.0 for original research illustrations and aggregate results |
+| Original research code in `reproduce_models/`, including training, pruning, evaluation and inference | [CC BY-SA 4.0](LICENSE) |
+| Original standalone figure tooling in `reproduce_figures/scripts/` and `reproduce_figures/reproduce.sh` | [CC BY-SA 4.0](LICENSE) |
+| Original aggregate numerical results in `reproduce_figures/data/`, original generated/reference figures and `assets/amharic_asr_toc.png` | [CC BY-SA 4.0](LICENSE) |
+| Other original documentation | [CC BY-SA 4.0](LICENSE) |
 | Third-party material and dependencies | Their respective original licenses; excluded from the grants above |
 | Future model weights | [Release plan](LICENSES/MODEL-WEIGHTS.md); not distributed here |
 
-The original figure tooling is independently available under MIT even where copies of that same original code appear within the model workflow. The MIT grant does not extend to the research training or inference implementation. PolyForm Noncommercial is source-available rather than OSI open source. Its official terms govern permitted use, including its provisions for noncommercial organizations.
+All original source code and research materials are licensed under CC BY-SA 4.0. Third-party license terms and previously granted rights remain unaffected.
 
 ## Upstream sources
 

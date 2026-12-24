@@ -226,7 +226,7 @@ Keep the original runs/data intact; use new output locations to reproduce. Do no
 
 ## 8. Publication and licensing
 
-Original research code is licensed under PolyForm Noncommercial 1.0.0. See [license scope and upstream notices](../../NOTICE.md) and the [publication links](../../README.md#publication-links). External checkpoints and datasets retain their respective licenses. The repository contains curated historical evidence; no new full training run is claimed.
+Original research code is licensed under CC BY-SA 4.0. See [license scope and upstream notices](../../NOTICE.md) and the [publication links](../../README.md#publication-links). External checkpoints and datasets retain their respective licenses. The repository contains curated historical evidence; no new full training run is claimed.
 
 ## 9. Export the trained model and benchmark inputs
 

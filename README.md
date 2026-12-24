@@ -2,7 +2,7 @@
 
 **Beniam Kumela · 2026**
 
-[Paper (arXiv; forthcoming)](#publication-links) · [Model weights (Hugging Face; forthcoming)](#publication-links) · [Licensing](#licensing)
+[Paper (arXiv; forthcoming)](#publication-links) · [Model weights (Hugging Face)](https://huggingface.co/beniam1/amharic-asr-303m) · [Licensing](#licensing)
 
 ![Graphical abstract from the manuscript](assets/amharic_asr_toc.png)
 
@@ -68,10 +68,18 @@ Follow the [training guide](reproduce_models/docs/training.md), the [FLEURS eval
 
 ## Publication links
 
-- **arXiv:** forthcoming. <!-- ARXIV_URL: replace with the assigned abstract URL -->
-- **Hugging Face:** forthcoming. <!-- HF_MODEL_URL: replace with the published model repository URL -->
+- **arXiv:** forthcoming.
+- **Hugging Face:** [https://huggingface.co/beniam1/amharic-asr-303m](https://huggingface.co/beniam1/amharic-asr-303m)
 
-The planned model repository will contain the compact PyTorch checkpoint, matched MLX FP32/FP16/INT8/INT4 variants, and separately documented ONNX and Core ML deployment exports. ONNX and Core ML are additional deployment artifacts, not configurations evaluated in the paper's matched MLX table. Release is subject to provenance, license and format-specific validation checks.
+The companion model repository contains the structurally
+pruned 303.05M-parameter PyTorch FP32 checkpoint and
+the four matched MLX variants: FP32, FP16, INT8 and INT4.
+
+The model repository is currently private pending
+public release.
+
+Model binaries are not distributed in this GitHub
+repository.
 
 ## Citation
 
@@ -86,4 +94,11 @@ The planned model repository will contain the compact PyTorch checkpoint, matche
 
 ## Licensing
 
-Original research/training/inference code: [PolyForm Noncommercial 1.0.0](LICENSE). Original figure-reproduction scripts: [MIT](LICENSES/MIT.txt). Original aggregate results and figures, including the graphical abstract: [CC BY 4.0](LICENSES/CC-BY-4.0.txt), to the extent the author holds the relevant rights. Third-party material retains its original terms. The intended noncommercial licensing of the author's contributions to future model weights is described in [LICENSES/MODEL-WEIGHTS.md](LICENSES/MODEL-WEIGHTS.md); no weights are distributed here. See [NOTICE.md](NOTICE.md) for upstream models and datasets and the scope of each license.
+All original contributions by Beniam Kumela,
+including training, pruning, inference and evaluation code,
+plotting scripts, model-weight contributions, numerical
+results, figures and documentation, are licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Third-party materials retain their respective upstream
+licenses. See [NOTICE.md](NOTICE.md) for attribution.
