@@ -2,7 +2,10 @@
 
 **Beniam Kumela · 2026**
 
-[Paper (arXiv; forthcoming)](#publication-links) · [Model weights (Hugging Face)](https://huggingface.co/beniam1/amharic-asr-303m) · [Licensing](#licensing)
+## Research Resources
+
+- [Paper (PDF)](./Kumela_Beniam_Towards_Efficient_On_Device_Amharic_ASR.pdf)
+- [Pretrained model weights](https://huggingface.co/beniam1/amharic-asr-303m)
 
 ![Graphical abstract from the manuscript](assets/amharic_asr_toc.png)
 
