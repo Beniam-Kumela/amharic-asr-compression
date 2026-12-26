@@ -1,15 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this research, please cite the accompanying manuscript."
+message: "If you use this repository, please cite it as below."
 title: "Towards Efficient On-Device Amharic ASR"
 authors:
   - family-names: Kumela
     given-names: Beniam
 type: software
-preferred-citation:
-  type: unpublished
-  title: "Towards Efficient On-Device Amharic ASR"
-  authors:
-    - family-names: Kumela
-      given-names: Beniam
-  year: 2026
-  notes: "Manuscript; arXiv identifier forthcoming."
+repository-code: "https://github.com/Beniam-Kumela/amharic-asr-compression"
+url: "https://github.com/Beniam-Kumela/amharic-asr-compression"

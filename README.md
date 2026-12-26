@@ -4,8 +4,8 @@
 
 ## Research Resources
 
-- [Paper (PDF)](./Kumela_Beniam_Towards_Efficient_On_Device_Amharic_ASR.pdf)
-- [Pretrained model weights](https://huggingface.co/beniam1/amharic-asr-303m)
+- [Research paper (PDF)](./Kumela_Beniam_Towards_Efficient_On_Device_Amharic_ASR.pdf)
+- [Pretrained models on Hugging Face](https://huggingface.co/beniam1/amharic-asr-303m)
 
 ![Graphical abstract from the manuscript](assets/amharic_asr_toc.png)
 
@@ -69,29 +69,26 @@ source env.sh
 
 Follow the [training guide](reproduce_models/docs/training.md), the [FLEURS evaluation guide](reproduce_models/fleurs/README.md) and the [matched MLX quantization guide](reproduce_models/matched_quantization/README.md). Use new output locations and do not overwrite historical evidence. Refer to the archived run-specific settings for exact experimental reproduction.
 
-## Publication links
+## Pretrained models
 
-- **arXiv:** forthcoming.
-- **Hugging Face:** [https://huggingface.co/beniam1/amharic-asr-303m](https://huggingface.co/beniam1/amharic-asr-303m)
+The companion [Hugging Face model repository](https://huggingface.co/beniam1/amharic-asr-303m)
+contains the structurally pruned 303.05M-parameter PyTorch
+FP32 checkpoint and four matched MLX variants: FP32, FP16,
+INT8 and INT4.
 
-The companion model repository contains the structurally
-pruned 303.05M-parameter PyTorch FP32 checkpoint and
-the four matched MLX variants: FP32, FP16, INT8 and INT4.
-
-The model repository is currently private pending
-public release.
-
-Model binaries are not distributed in this GitHub
-repository.
+Model binaries are not distributed in this GitHub repository.
 
 ## Citation
 
+If you use this repository in your research, please cite:
+
 ```bibtex
-@unpublished{kumela2026efficientamharicasr,
+@misc{kumela2026efficientamharicasr,
   author = {Kumela, Beniam},
   title  = {Towards Efficient On-Device Amharic ASR},
   year   = {2026},
-  note   = {Manuscript; arXiv identifier forthcoming}
+  url    = {https://github.com/Beniam-Kumela/amharic-asr-compression},
+  note   = {GitHub repository}
 }
 ```
 
