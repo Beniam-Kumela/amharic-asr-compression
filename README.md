@@ -4,7 +4,7 @@
 
 ## Research Resources
 
-- [Research paper (PDF)](./Kumela_Beniam_Towards_Efficient_On_Device_Amharic_ASR.pdf)
+- [Research paper (Preprints.org)](https://doi.org/10.20944/preprints202612.3002.v1)
 - [Pretrained models on Hugging Face](https://huggingface.co/beniam1/amharic-asr-303m)
 
 ![Graphical abstract from the manuscript](assets/amharic_asr_toc.png)
@@ -84,11 +84,13 @@ If you use this repository in your research, please cite:
 
 ```bibtex
 @misc{kumela2026efficientamharicasr,
-  author = {Kumela, Beniam},
-  title  = {Towards Efficient On-Device Amharic ASR},
-  year   = {2026},
-  url    = {https://github.com/Beniam-Kumela/amharic-asr-compression},
-  note   = {GitHub repository}
+  author    = {Kumela, Beniam},
+  title     = {Towards Efficient On-Device Amharic ASR},
+  year      = {2026},
+  publisher = {Preprints.org},
+  doi       = {10.20944/preprints202612.3002.v1},
+  url       = {https://doi.org/10.20944/preprints202612.3002.v1},
+  note      = {Preprint}
 }
 ```
 
